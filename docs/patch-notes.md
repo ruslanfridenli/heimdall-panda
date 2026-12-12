@@ -1,2 +1,3 @@
 # patch notes
 - patch 7 — heimdall panda — pomodoro flow
+- patch 8 — heimdall panda — pomodoro flow
